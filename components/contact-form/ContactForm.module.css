@@ -1,0 +1,17 @@
+.contactForm .formControl {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4em;
+    color: var(--rv-primary);
+    background: var(--rv-white);
+    border: none;
+    border-radius: 10px;
+    padding: 22px 20px;
+    box-shadow: none;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.contactForm .formControl::placeholder {
+    color: var(--rv-primary);
+}

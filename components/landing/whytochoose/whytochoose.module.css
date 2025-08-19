@@ -1,0 +1,69 @@
+.autoContainer {
+    position: static;
+    max-width: 1200px;
+    padding: 0px 15px;
+    margin: 0 auto;
+}
+
+.iconBoxAll {
+    position: relative;
+}
+
+.iconContent {
+    position: relative;
+    padding: 40px 30px 30px;
+    background: #fff;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 3px solid #fff;
+    transition: all 700ms ease 100ms;
+    box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, .09);;
+}
+
+.styleFive .iconContent .icon {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.styleFive .iconContent small {
+    position: absolute;
+    font-size: 48px;
+    line-height: 60px;
+    color: #f0f3f9;
+    right: 20px;
+    top: 55px;
+    font-weight: 700;
+}
+
+.styleFive .iconContent .hoverContent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    display: block;
+    padding: 0px 40px;
+    transition: all 700ms ease 100ms;
+    opacity: 0;
+    transform-style: preserve-3d;
+    transform: perspective(1200px) rotateX(-45deg) translateZ(-50px);
+    background: var(--primary-color-one);
+    border-radius: 10px;
+}
+
+.styleFive .iconContent .hoverContent .content {
+    display: table;
+    width: 100%;
+    height: 100%;
+}
+
+.styleFive .iconContent .hoverContent .content .inner {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.iconContent:hover .hoverContent {
+    opacity: 1;
+    transform: scale(1);
+}

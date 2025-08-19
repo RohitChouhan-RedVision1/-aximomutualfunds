@@ -1,0 +1,104 @@
+.title_all_box .title_sections .before_title {
+    position: relative;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--rv-primary);
+    font-family: var(--creote-family-one);
+    margin-bottom: 10px;
+    display: inline-block;
+    padding-left: 38px;
+    margin-bottom: 7px;
+}
+
+.title_all_box .title_sections .before_title::before {
+    position: absolute;
+    content: "";
+    width: 30px;
+    height: 1px;
+    background: var(--rv-primary);
+    left: 0;
+    top: 12px;
+}
+
+
+
+
+.title_all_box .title_sections h2 {
+    font-size: 40px;
+    line-height: 48px;
+    color: #282f3b;
+    font-weight: 700;
+}
+
+
+.title_all_box .title_sections p {
+    margin-top: 12px;
+    font-size: 16px;
+    line-height: 26px;
+
+    font-weight: 400;
+    margin-bottom: 15px;
+    transition: 0.5 sease-in-out;
+}
+
+
+.process_box {
+    position: relative;
+}
+
+.process_box .process_box_outer_three {
+    position: relative;
+}
+
+.process_box .process_box_outer_three .icon {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.process_box .process_box_outer_three .icon img {
+    height: 50px;
+    width: auto;
+    margin-bottom: 5px;
+}
+
+.process_box .process_box_outer_three h2 a {
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 8px;
+    display: block;
+    font-weight: 700;
+    color: #282f3b;
+}
+
+
+.process_box .process_box_outer_three h2 a:hover {
+    color: var(--rv-secondary);
+
+}
+
+.process_box .process_box_outer_three .number h6 {
+    font-size: 50px;
+    color: #f0f3f9;
+    display: block;
+    line-height: 50px;
+}
+
+.divider_1 {
+    border-bottom: 1px solid #e4e7ee;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.image_boxes {
+    border: 10px solid #e4e7ee;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.image_boxes img {
+    height: 470px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}

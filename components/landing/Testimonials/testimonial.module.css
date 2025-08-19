@@ -1,0 +1,23 @@
+.mainBox{
+    background: url("/testimonial.png");
+    background-repeat: no-repeat;
+    width: 100%;
+    background-size: contain;
+    background-position: center;
+    height: 700px;
+}
+
+
+/* Optional: tweak height for small screens */
+@media (max-width: 1020px) {
+    .mainBox {
+        height: 500px;
+    }
+}
+
+@media (max-width: 720px) {
+    .mainBox {
+        height: 300px;
+    }
+}
+

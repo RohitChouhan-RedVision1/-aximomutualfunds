@@ -1,0 +1,14 @@
+/* clientSection.css */
+.slider {
+  display: flex;
+  overflow: hidden;
+}
+
+.image-slide {
+  flex: 0 0 30%; /* Make each image take up 100% of the container */
+}
+
+img {
+  width: 20%; /* Ensure images stretch across the width of the container */
+  height: auto;
+}

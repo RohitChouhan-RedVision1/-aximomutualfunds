@@ -1,0 +1,185 @@
+@import "tailwindcss";
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-popins);
+}
+
+h1 {
+    font-size: 2.75rem;
+}
+
+h2 {
+    font-size: 2.25rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+h4 {
+    font-size: 1.5rem;
+}
+
+h5 {
+    font-size: 1.25rem;
+}
+
+h6 {
+    font-size: 1rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.page-header {
+    background-color: var(--rv-primary);
+    background-image: url('/images/page-header-bg.svg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 150px 0px 80px;
+}
+
+.page-header-box {
+    text-align: center;
+}
+
+.page-header-box h1 {
+    display: inline-block;
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.2em;
+    letter-spacing: -0.02em;
+    color: var(--rv-white);
+    text-align: center;
+    margin-bottom: 10px;
+    cursor: none;
+}
+
+.page-header-box ol {
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.page-header-box ol li.breadcrumb-item {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: var(--white-color);
+}
+
+.page-header-box ol li.breadcrumb-item a {
+    color: inherit;
+}
+
+.btn {
+    max-width: 200px;
+    padding: 10px 20px;
+    border-radius: 10px 0px 10px 0px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+}
+
+.btn-primary {
+    background-color: var(--rv-primary);
+    color: var(--rv-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--rv-forth);
+    color: var(--rv-white);
+    /* border: var(--rv-primary) solid 1px; */
+}
+
+:root {
+    --woocommerce: #a46497;
+    --wc-green: #7ad03a;
+    --wc-red: #a00;
+    --wc-orange: #ffba00;
+    --wc-blue: #2ea2cc;
+    --wc-primary: #a46497;
+    --wc-primary-text: #fff;
+    --wc-secondary: #ebe9eb;
+    --wc-secondary-text: #515151;
+    --wc-highlight: #77a464;
+    --wc-highligh-text: #fff;
+    --wc-content-bg: #fff;
+    --wc-subtext: #767676;
+    --primary-color-one: #118A8B;
+    --menu-active-color: #078586;
+    --primary-color-two: #282f3b;
+    --heading-dark: #282f3b;
+    --link-color-dark: #282f3b;
+    --menu-color: #282f3b;
+    --menu-dropdown-color: #282f3b;
+    --primary: #033d49;
+    --secondary: #b18c4a;
+    --heading-dark: var(--rv-bg-black);
+    --rv-primary: #0c5441;
+    --rv-border: #d4af22;
+    --rv-bg-primary: #0c5441;
+    --rv-secondary: #d4af22;
+    --rv-third: #b18b4a3d;
+    --rv-forth: #044064;
+    --rv-bg-secondary: #b18c4a;
+    --rv-black: #000000;
+    --rv-bg-black: #000000;
+    --rv-white: #ffffff;
+    --rv-bg-white: #ffffff;
+    --rv-bg-light: #dddddd;
+    --rv-bg-dark: #dddddd;
+    --rv-bg-gradient: linear-gradient(180deg, var(--primary-color-one) 0%, #FFFFFF 63%) --rv-font-body: "Roboto";
+    --rv-font-heading: "poppins";
+    --primary-color: #2e4a59;
+    --secondary-color: #f4f4f4;
+    --text-color: var(--rv-secondary);
+    --accent-color: var(--rv-third);
+    --dark-color: #2e4a59;
+    --white-color: #FFFFFF;
+    --divider-color: #F3F3F3;
+    --dark-divider-color: #FFFFFF1A;
+    --error-color: rgb(230, 87, 87);
+    --default-font: "DM Sans", sans-serif;
+}
+
+.dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+}
+
+body {
+    color: var(--foreground);
+    background: var(--background);
+    font-family: "poppins", sans-serif;
+}

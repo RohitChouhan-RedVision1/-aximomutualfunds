@@ -1,0 +1,93 @@
+.banner_main {
+  background-color: var(--rv-primary);
+  background-image: var(--rv-primary);
+}
+
+.banner_section_hm_15 {
+  position: relative;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  transition: 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.banner_section_hm_15 .image {
+  margin-top: 30px;
+  border-radius: 30px;
+  position: relative;
+  height: 600px;
+  text-align: center;
+  background: url(/images/banner-image.webp) no-repeat center center;
+  background-size: cover;
+  background-color: var(--rv-primary);
+}
+
+.video_box {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  width: 70px;
+  height: 70px;
+  display: inline-block;
+}
+
+.video_box button {
+  position: relative;
+  display: inline-block;
+  font-size: 30px !important;
+  color: var(--rv-white);
+  width: 70px;
+  height: 70px;
+  line-height: 75px;
+  text-align: center !important;
+  border-radius: 50%;
+  background: var(--rv-primary);
+  background-image: inherit;
+  z-index: 10;
+}
+
+.Ciplay {
+  position: relative;
+  top: 13px;
+  left: 17px;
+  font-size: 45px;
+}
+
+.video_box:before,
+.video_box:after {
+  width: 0px;
+  height: 0px;
+  border-radius: 50%;
+  background: rgb(210 102 102 / 40%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 0.9s;
+  content: "";
+  position: absolute;
+  animation: ripple 3s infinite;
+  transition: all 0.4sease;
+  z-index: 0;
+}
+
+.title_all_box {
+  position: relative;
+}
+
+.title_sections {
+  position: relative;
+}
+
+.before_title {
+  color: #fff;
+  padding: 0px 0px 10px 0px;
+}
+
+.medium_container {
+  position: static;
+  margin: 0 auto;
+  margin-bottom: -230px;
+}

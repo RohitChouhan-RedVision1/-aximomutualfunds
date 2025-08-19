@@ -1,0 +1,135 @@
+/* Blog.module.css */
+
+/* Grid Box */
+ .grid_show_case .grid_box {
+    width: 100%;
+    padding: 0px 12px;
+    margin-bottom: 25px;
+}
+
+ .content_box {
+    min-height: 370px;
+    position: relative;
+    padding: 25px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+  
+  /* News Box Style Two */
+  .news_boxStyleTwo {
+    position: relative;
+    min-height: 370px;
+    padding: 25px;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  
+  /* Overlay Style */
+  .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: #282f3c;
+    opacity: 0.4;
+    z-index: 1;
+    transition: 0.9s ease-in-out;
+  }
+  
+  /* Content Box Image */
+  .content_box .img_fluids{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 0;
+    border-radius: 13px;
+  }
+  
+  /* Category */
+  .content_box .category {
+    position: relative;
+    z-index: 2;
+}
+
+.content_box .category a {
+    font-size: 18px;
+    font-family: var(--creote-family-one);
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+}
+  
+.content_box .category a i {
+    margin-right: 6px;
+    font-size: 14px;
+}
+
+.content_box .content_mid {
+    padding: 200px 10px 0px;
+  
+    position: relative;
+    z-index: 2;
+    text-align: left;
+ 
+}
+
+.content_box .content_mid .date_in_number {
+    display: block;
+    color: #fff;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.content_box .content_mid h2 a {
+    display: block;
+    color: #fff;
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+ .content_box .auhtour_box {
+    position: absolute;
+    z-index: 2;
+    left: 20px;
+    bottom: 20px;
+}
+
+.content_box .auhtour_box img {
+    width: 50px;
+    height: 50px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    float: left;
+    border-radius: 50%;
+}
+
+.content_box .auhtour_box .contnet_a {
+    position: relative;
+    margin-left: 60px;
+    padding: 6px 0px 0px 0px;
+}
+
+ .content_box .auhtour_box .contnet_a p {
+    font-family: var(--creote-family-one);
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #fff;
+}
+
+ .content_box .auhtour_box .contnet_a h4 {
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 700;
+    color: #fff;
+}

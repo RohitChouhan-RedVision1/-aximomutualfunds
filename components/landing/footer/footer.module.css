@@ -1,0 +1,31 @@
+.footer_area {
+    background-color: transparent;
+    /* background-image: linear-gradient(180deg, #FFFFFF 3%, #F0F3F9 100%); */
+}
+
+.large_container {
+    position: static;
+    max-width: 1480px;
+    padding: 0px 15px;
+    margin: 0 auto;
+}
+
+.fo_wid_title {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.fo_wid_title:before {
+    position: absolute;
+    content: "";
+    width: 70px;
+    height: 3px;
+    background: var(--rv-primary);
+    left: 0;
+    bottom: -15px;
+}
+
+.footer_logo a .logo_default {
+    height: 80px;
+    object-fit: contain;
+}

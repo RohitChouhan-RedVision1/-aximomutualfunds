@@ -1,0 +1,22 @@
+.breadcrumbList {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    li {
+        color: var(--rv-white);
+        &::after {
+            content: '';
+            position: relative;
+            left: 10px;
+        }
+        &:last-child {
+            &::after {
+                content: unset;
+            }
+        }
+        a {
+            color: var(--rv-white);
+            text-decoration: underline;
+        }
+    }
+}

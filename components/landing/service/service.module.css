@@ -1,0 +1,150 @@
+.fourColumn {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gridShowCase {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.gridBox {
+    width: 100%;
+    padding: 0px 12px;
+    margin-bottom: 25px;
+}
+
+.servicePost {
+    position: relative;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.09);
+    box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, .09);
+    transition: all 0.6s ease-in-out;
+}
+
+.servicePost:hover::before {
+    opacity: 1;
+    top: 50px;
+}
+
+.servicePost::before {
+    position: absolute;
+    content: "";
+    width: 5px;
+    height: 50px;
+    left: 0;
+    bottom: 0;
+    background: var(--rv-primary);
+    opacity: 0;
+    transition: all 0.6s ease-in-out;
+    top: 100%;
+    z-index: 1;
+}
+
+/* Style Four */
+.styleFour .imageBox {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 36px;
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
+
+.styleFour .contentInBox {
+    position: relative;
+    padding: 10px 20px 25px;
+}
+
+.styleFour .iconBox {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.styleFour .iconBox::before {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    font-size: 30px;
+    border-radius: 5px;
+    color: #fff;
+    content: "";
+    text-align: center;
+    display: block;
+    margin-bottom: 20px;
+    background: var(--rv-primary);
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+    padding-bottom: 20px;
+}
+
+.styleFour .iconBox .icon {
+    position: absolute;
+    font-size: 25px;
+    line-height: 25px;
+    height: 25px;
+    text-align: center;
+    color: #fff;
+    top: 0;
+    z-index: 42;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    margin: auto;
+}
+
+.styleFour .bgIm {
+    position: absolute;
+    right: 27px;
+    top:20px;
+    font-size: 50px;
+    color: white;
+    transition: all 0.6s ease-in-out;
+}
+
+.styleFour h2 .Link{
+    font-size: 20px;
+    font-weight: 700;
+    color: #282f3b;
+    margin-top: 30px;
+}
+
+.readMore:hover  {
+    color: var( --rv-primary);
+}
+
+.readMore {
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: all 0.6s ease-in-out;
+    color:black
+}
+
+.styleFour:hover::after {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.styleFour::after {
+    position: absolute;
+    content: "";
+    width: 10px;
+    height: 10px;
+    left: 38px;
+    top: 40px;
+    background: white;
+    transition: all 0.6s ease-in-out;
+    z-index: -1;
+}
+
+@media (max-width: 700px) {
+    .gridBox {
+        width: 100%;
+    }
+}
